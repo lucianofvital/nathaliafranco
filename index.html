@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Nathália Franco | Advocacia Previdenciária, Trabalhista e Soluções Jurídicas</title>
+  <meta name="description" content="Escritório de advocacia especializado em Direito Previdenciário (INSS, BPC/LOAS), Trabalhista e Regularizações Imobiliárias. Atendimento presencial em Carpina e online para todo o Brasil.">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dra. Nathália Franco Advocacia | Proteção de Direitos e Soluções Jurídicas">
+  <meta property="og:description" content="Atendimento jurídico humanizado e focado em resultados. Especialista em BPC, aposentadorias, rescisões trabalhistas e demandas patrimoniais.">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0B1325',
+              dark: '#0F172A',
+              card: '#162238',
+              gold: '#C5A880',
+              goldHover: '#B39368',
+              goldLight: '#F5EFEB',
+              textPrimary: '#0F172A',
+              textSecondary: '#475569',
+              bgLight: '#F8F9FA'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Nathália Franco Advocacia",
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=1200",
+    "telephone": "+5581998365899",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Mal. Deodoro da Fonseca, 293 - São Sebastião",
+      "addressLocality": "Carpina",
+      "addressRegion": "PE",
+      "postalCode": "55818-550",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "17"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "08:00",
+        "closes": "12:00"
+      }
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body class="bg-brand-bgLight text-brand-textPrimary font-sans antialiased selection:bg-brand-gold selection:text-white">
+
+  <!-- =====================================================
+       HEADER / NAVIGATION
+       Objetivo: navegação intuitiva, status e CTA instantâneo
+  ===================================================== -->
+  <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-4 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto backdrop-blur-md bg-brand-navy/90 border border-white/10 rounded-2xl px-5 py-3.5 flex items-center justify-between shadow-2xl">
+      <a href="#" class="flex flex-col">
+        <span class="font-serif text-lg sm:text-xl font-semibold tracking-wide text-white">Nathália Franco</span>
+        <span class="text-[10px] tracking-widest uppercase text-brand-gold font-medium">Advocacia & Consultoria</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300 font-medium">
+        <a href="#atuacao" class="hover:text-brand-gold transition-colors">Áreas de Atuação</a>
+        <a href="#diferenciais" class="hover:text-brand-gold transition-colors">Diferenciais</a>
+        <a href="#sobre" class="hover:text-brand-gold transition-colors">Sobre</a>
+        <a href="#avaliacoes" class="hover:text-brand-gold transition-colors">Avaliações</a>
+        <a href="#faq" class="hover:text-brand-gold transition-colors">Dúvidas Frequentes</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20sobre%20o%20meu%20caso." 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 bg-brand-gold hover:bg-brand-goldHover text-brand-navy text-xs sm:text-sm font-semibold py-2.5 px-4 sm:px-5 rounded-xl transition-all shadow-md shadow-brand-gold/20 hover:scale-[1.02]">
+          <i data-lucide="message-square" class="w-4 h-4"></i>
+          <span>Falar com a Advogada</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-toggle" class="md:hidden p-2 text-white hover:text-brand-gold focus:outline-none" aria-label="Abrir Menu">
+        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-2 backdrop-blur-lg bg-brand-navy/95 border border-white/10 rounded-2xl p-6 shadow-2xl flex-col gap-4 text-white">
+      <a href="#atuacao" class="mobile-nav-link text-base py-2 border-b border-white/5">Áreas de Atuação</a>
+      <a href="#diferenciais" class="mobile-nav-link text-base py-2 border-b border-white/5">Diferenciais</a>
+      <a href="#sobre" class="mobile-nav-link text-base py-2 border-b border-white/5">Sobre</a>
+      <a href="#avaliacoes" class="mobile-nav-link text-base py-2 border-b border-white/5">Avaliações</a>
+      <a href="#faq" class="mobile-nav-link text-base py-2 border-b border-white/5">Dúvidas Frequentes</a>
+      <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica%20sobre%20o%20meu%20caso." 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="inline-flex items-center justify-center gap-2 bg-brand-gold text-brand-navy font-semibold py-3 px-5 rounded-xl mt-2">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span>Atendimento via WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         HERO SECTION
+         Objetivo: Clareza imediata de posicionamento e autoridade
+    ===================================================== -->
+    <section class="relative min-h-[92vh] flex items-center pt-28 pb-16 px-4 sm:px-8 bg-brand-navy overflow-hidden">
+      <!-- Background Ambient Elements -->
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(197,168,128,0.15),rgba(255,255,255,0))] pointer-events-none"></div>
+      <div class="absolute -right-32 top-1/4 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+        
+        <div class="lg:col-span-7 flex flex-col items-start space-y-6 hero-content">
+          <!-- Trust Badge -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-brand-gold">
+            <span class="flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Atendimento Personalizado • Presencial & Online</span>
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl text-white font-medium leading-[1.15] tracking-tight">
+            Defesa rigorosa dos seus <span class="italic text-brand-gold font-normal">direitos trabalhistas</span> e benefícios previdenciários.
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl font-light">
+            Especialista em concessão de <strong>BPC/LOAS</strong>, aposentadorias do INSS, reversões trabalhistas e resoluções patrimoniais com rapidez, ética e proximidade.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto pt-2">
+            <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20uma%20an%C3%A1lise%20sobre%20meu%20caso." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center justify-center gap-3 bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-semibold text-base px-7 py-4 rounded-xl shadow-xl shadow-brand-gold/20 transition-all hover:scale-[1.02]">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Consultar Meu Caso com a Dra. Nathália</span>
+            </a>
+            <a href="#atuacao" class="inline-flex items-center justify-center gap-2 text-slate-300 hover:text-white px-6 py-4 rounded-xl border border-white/10 hover:bg-white/5 transition-all text-sm font-medium">
+              <span>Conhecer Especialidades</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Social Proof Quick Bar -->
+          <div class="pt-6 border-t border-white/10 flex flex-wrap items-center gap-6 text-xs text-slate-300">
+            <div class="flex items-center gap-2">
+              <div class="flex text-amber-400">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="font-semibold text-white">Nota 5.0</span> no Google
+            </div>
+            <span class="hidden sm:inline text-white/20">•</span>
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="shield-check" class="w-4 h-4 text-brand-gold"></i>
+              <span>Advocacia humanizada e transparente</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 relative hero-image-container">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Frame Decoration -->
+            <div class="absolute -inset-2 bg-gradient-to-tr from-brand-gold/40 to-transparent rounded-3xl blur-md"></div>
+            <div class="relative bg-brand-card border border-white/10 rounded-2xl overflow-hidden shadow-2xl">
+              <!-- SUBSTITUIR POR FOTO REAL DO CLIENTE / BANCO COERENTE -->
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" 
+                   alt="Dra. Nathália Franco no ambiente de trabalho jurídico" 
+                   width="800" 
+                   height="950" 
+                   class="w-full h-[450px] sm:h-[500px] object-cover object-top filter brightness-[0.97]">
+              
+              <!-- Floating Overlay Card -->
+              <div class="absolute bottom-4 left-4 right-4 bg-brand-navy/90 backdrop-blur-md border border-white/15 p-4 rounded-xl text-white">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-lg bg-brand-gold/20 flex items-center justify-center text-brand-gold">
+                    <i data-lucide="scale" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-sm font-semibold">Atendimento Estratégico</h4>
+                    <p class="text-xs text-slate-300">Carpina • Recife • Atendimento Online em Todo o País</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ÁREAS DE ATUAÇÃO
+         Objetivo: Explicar os serviços com foco nas dores reais
+    ===================================================== -->
+    <section id="atuacao" class="py-20 sm:py-28 px-4 sm:px-8 bg-brand-bgLight">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16 section-header">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-gold bg-brand-gold/10 px-3.5 py-1.5 rounded-full">Especialidades</span>
+          <h2 class="font-serif text-3xl sm:text-4xl text-brand-navy font-semibold mt-3 mb-4">
+            Soluções jurídicas estruturadas para o que é essencial para você
+          </h2>
+          <p class="text-brand-textSecondary text-base">
+            Cada processo é tratado com rigor técnico, acompanhamento detalhado e total clareza em todas as fases.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Card 1: BPC / LOAS -->
+          <div class="service-card bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-xl bg-brand-navy flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="heart-handshake" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">Especialidade Principal</span>
+              <h3 class="font-serif text-2xl text-brand-navy font-semibold mt-1 mb-3">BPC / LOAS (Idosos e PCD)</h3>
+              <p class="text-brand-textSecondary text-sm leading-relaxed mb-6">
+                Concessão do benefício assistencial para pessoas com deficiência ou idosos em situação de vulnerabilidade, mesmo sem ter contribuído ao INSS.
+              </p>
+              <ul class="space-y-2.5 text-xs text-slate-600 mb-6">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Análise de requisitos médicos e sociais</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Reversão de pedidos negados pelo INSS</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Preciso%20de%20aux%C3%ADlio%20com%20o%20benef%C3%ADcio%20BPC%2FLOAS." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center justify-between text-xs font-bold text-brand-navy group-hover:text-brand-gold transition-colors pt-4 border-t border-slate-100">
+              <span>Analisar meu direito ao BPC</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Card 2: Direito Previdenciário / INSS -->
+          <div class="service-card bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-xl bg-brand-navy flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="file-badge-2" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">Previdenciário</span>
+              <h3 class="font-serif text-2xl text-brand-navy font-semibold mt-1 mb-3">Aposentadorias e INSS</h3>
+              <p class="text-brand-textSecondary text-sm leading-relaxed mb-6">
+                Planejamento previdenciário minucioso, pedidos de aposentadoria por tempo, idade, invalidez e auxílio por incapacidade temporária.
+              </p>
+              <ul class="space-y-2.5 text-xs text-slate-600 mb-6">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Revisão e cálculo do melhor benefício</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Ações judiciais contra indeferimentos</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20uma%20an%C3%A1lise%20sobre%20minha%20aposentadoria%2Fbenef%C3%ADcio%20do%20INSS." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center justify-between text-xs font-bold text-brand-navy group-hover:text-brand-gold transition-colors pt-4 border-t border-slate-100">
+              <span>Falar sobre benefício do INSS</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Card 3: Direito Trabalhista -->
+          <div class="service-card bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-xl bg-brand-navy flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="briefcase" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">Trabalhista</span>
+              <h3 class="font-serif text-2xl text-brand-navy font-semibold mt-1 mb-3">Direito do Trabalho</h3>
+              <p class="text-brand-textSecondary text-sm leading-relaxed mb-6">
+                Recuperação de verbas rescisórias, horas extras, adicionais de insalubridade e periculosidade, rescisão indireta e acidentes de trabalho.
+              </p>
+              <ul class="space-y-2.5 text-xs text-slate-600 mb-6">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Auditoria e cálculo exato de direitos</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Representação combativa e ética</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20meus%20direitos%20trabalhistas." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center justify-between text-xs font-bold text-brand-navy group-hover:text-brand-gold transition-colors pt-4 border-t border-slate-100">
+              <span>Consultar direitos trabalhistas</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Card 4: Demandas Patrimoniais e Imobiliárias -->
+          <div class="service-card bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-xl bg-brand-navy flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="home" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">Patrimônio & Contratos</span>
+              <h3 class="font-serif text-2xl text-brand-navy font-semibold mt-1 mb-3">Desembaraço Imobiliário</h3>
+              <p class="text-brand-textSecondary text-sm leading-relaxed mb-6">
+                Regularização de imóveis, contratos de compra e venda, desembaraço documental e proteção do seu patrimônio familiar em Carpina e região.
+              </p>
+              <ul class="space-y-2.5 text-xs text-slate-600 mb-6">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Agilidade cartorária e documental</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                  <span>Segurança jurídica nas transações</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Preciso%20de%20ajuda%20com%20desembara%C3%A7o%20e%20regulariza%C3%A7%C3%A3o%20imobili%C3%A1ria." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center justify-between text-xs font-bold text-brand-navy group-hover:text-brand-gold transition-colors pt-4 border-t border-slate-100">
+              <span>Regularizar meu imóvel</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Card 5: Consultoria & Demandas Cíveis -->
+          <div class="service-card bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group md:col-span-2 lg:col-span-2">
+            <div class="max-w-xl">
+              <div class="w-14 h-14 rounded-xl bg-brand-navy flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="scale" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">Assessoria Completa</span>
+              <h3 class="font-serif text-2xl text-brand-navy font-semibold mt-1 mb-3">Assessoria Jurídica Preventiva e Contenciosa</h3>
+              <p class="text-brand-textSecondary text-sm leading-relaxed mb-6">
+                Atuação dedicada para resolver impasses de forma segura, evitando desgastes prolongados e resguardando seus interesses em âmbitos administrativos e judiciais.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <span class="text-xs text-slate-500">Atendimento presencial em Carpina e digital em todo o território nacional.</span>
+              <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20solicitar%20uma%20consulta%20jur%C3%ADdica." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="inline-flex items-center gap-2 bg-brand-navy text-white text-xs font-semibold px-4 py-2.5 rounded-lg hover:bg-brand-card transition-colors">
+                <span>Agendar Consulta Jurídica</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-brand-gold"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         DIFERENCIAIS & METODOLOGIA
+         Objetivo: Transmitir proximidade e rigor técnico
+    ===================================================== -->
+    <section id="diferenciais" class="py-20 bg-brand-navy text-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5 space-y-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-gold">Por que nosso atendimento é diferente</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium leading-tight">
+              Atenção humanizada nos momentos mais delicados da sua vida.
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              O direito não deve ser frio nem inacessível. Nosso compromisso é manter você informado em cada etapa com linguagem simples, acolhimento genuíno e transparência absoluta.
+            </p>
+
+            <div class="pt-2">
+              <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20conversar%20sobre%20meu%20caso." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="inline-flex items-center gap-2.5 bg-brand-gold hover:bg-brand-goldHover text-brand-navy text-sm font-semibold px-6 py-3.5 rounded-xl transition-all">
+                <i data-lucide="message-square" class="w-4 h-4"></i>
+                <span>Tirar Dúvidas com a Especialista</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            
+            <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-4">
+                <i data-lucide="user-check" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-serif text-lg font-semibold mb-2">Atendimento Direto</h3>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Você conversa diretamente com a advogada responsável pelo seu caso, sem intermediários confusos ou respostas automáticas.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-4">
+                <i data-lucide="zap" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-serif text-lg font-semibold mb-2">Agilidade e Soluções</h3>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Compromisso com o andamento célere do seu processo, buscando soluções rápidas e desburocratizadas para sua demanda.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-4">
+                <i data-lucide="laptop" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-serif text-lg font-semibold mb-2">Presencial ou 100% Online</h3>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Flexibilidade completa para quem prefere comparecer ao escritório em Carpina ou ser atendido com toda comodidade pelo WhatsApp e vídeo.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+              <div class="w-10 h-10 rounded-lg bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-4">
+                <i data-lucide="shield" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-serif text-lg font-semibold mb-2">Ética & Transparência</h3>
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                Diagnóstico sincero sobre a viabilidade de cada caso, sem criar falsas expectativas e sempre pautada na ética profissional.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROVA SOCIAL (AVALIAÇÕES REAIS DO GOOGLE)
+         Objetivo: Construir confiança inquestionável com dados verídicos
+    ===================================================== -->
+    <section id="avaliacoes" class="py-20 sm:py-28 px-4 sm:px-8 bg-brand-bgLight">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200/60 px-3.5 py-1.5 rounded-full text-xs font-semibold text-amber-900 mb-3">
+            <div class="flex text-amber-500">
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+            </div>
+            <span>5.0 de Avaliação no Google Meu Negócio</span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl text-brand-navy font-semibold">
+            O que dizem os clientes atendidos pelo escritório
+          </h2>
+          <p class="text-brand-textSecondary text-sm sm:text-base mt-3">
+            Depoimentos espontâneos e públicos deixados por quem confiou suas causas aos nossos cuidados.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Depoimento 1: Vitória Guerra -->
+          <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col justify-between testimonial-card">
+            <div>
+              <div class="flex text-amber-400 mb-4">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+                “Sou muito grata pelo seu trabalho e apoio! Nathalia sempre foi super atenciosa, prestativa e esteve ao meu lado em todos os momentos que precisei. Sua dedicação fizeram toda a diferença num momento bem delicado pra mim. Além de uma profissional incrível, é uma pessoa maravilhosa! Obrigada Nathalia!”
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+              <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-navy flex items-center justify-center font-bold text-sm">
+                VG
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-brand-navy">Vitória Guerra</h4>
+                <span class="text-xs text-slate-500">Avaliação verificada via Google</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Depoimento 2: Rony Melo -->
+          <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col justify-between testimonial-card">
+            <div>
+              <div class="flex text-amber-400 mb-4">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+                “Contratei o escritório da Dra. Nathalia Franco para resolver um desembaraço imobiliário na cidade de Carpina, e ela solucionou tudo muito rapidamente! O serviço foi tão bom que estou pensando em contratá-la novamente para ajudar num problema semelhante em Recife.”
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+              <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-navy flex items-center justify-center font-bold text-sm">
+                RM
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-brand-navy">Rony Melo</h4>
+                <span class="text-xs text-slate-500">Local Guide no Google</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Depoimento 3: Cleidson da Silva Andrade -->
+          <div class="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col justify-between testimonial-card">
+            <div>
+              <div class="flex text-amber-400 mb-4">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+                “A equipe da Nathalia Franco Advocacia se destaca pela competência, dedicação e excelência no atendimento. Com profundo conhecimento jurídico e um compromisso ético admirável, entregam soluções seguras e eficazes aos clientes. Um escritório que transmite confiança e seriedade em cada demanda.”
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+              <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-navy flex items-center justify-center font-bold text-sm">
+                CA
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-brand-navy">Cleidson da Silva Andrade</h4>
+                <span class="text-xs text-slate-500">Avaliação verificada via Google</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SOBRE A ADVOGADA
+         Objetivo: Humanização e credibilidade
+    ===================================================== -->
+    <section id="sobre" class="py-20 sm:py-28 px-4 sm:px-8 bg-white border-y border-slate-200">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
+            <!-- SUBSTITUIR POR FOTO REAL DO CLIENTE -->
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=800" 
+                 alt="Dra. Nathália Franco no escritório" 
+                 width="800" 
+                 height="900" 
+                 class="w-full h-[480px] object-cover object-center filter grayscale-[20%] hover:grayscale-0 transition-all duration-500">
+            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-brand-navy via-brand-navy/60 to-transparent p-6 text-white">
+              <p class="font-serif text-xl font-semibold">Dra. Nathália Franco</p>
+              <p class="text-xs text-brand-gold">Advogada Previdenciária, Trabalhista e Patrimonial</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-gold bg-brand-gold/10 px-3 py-1 rounded-full">Perfil Profissional</span>
+          <h2 class="font-serif text-3xl sm:text-4xl text-brand-navy font-semibold leading-tight">
+            Compromisso ético, rigor técnico e proximidade com quem mais precisa.
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            À frente da <strong>Nathália Franco Advocacia</strong>, a Dra. Nathália atua de forma incansável na defesa dos direitos de trabalhadores e pessoas que buscam amparo previdenciário e assistencial junto ao INSS.
+          </p>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Com sede em Carpina - PE e atuação estendida a Recife e clientes em todo o Brasil por atendimento digital, o escritório consolidou sua reputação com base em três pilares: <em>escuta atenta</em>, <em>estratégia personalizada</em> e <em>resolução ágil</em>.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-brand-bgLight border border-slate-200">
+              <span class="font-serif text-2xl font-bold text-brand-navy block">5.0 ★</span>
+              <span class="text-xs text-slate-500">Excelência reconhecida pelos clientes</span>
+            </div>
+            <div class="p-4 rounded-xl bg-brand-bgLight border border-slate-200">
+              <span class="font-serif text-2xl font-bold text-brand-navy block">100%</span>
+              <span class="text-xs text-slate-500">Foco em transparência e ética jurídica</span>
+            </div>
+          </div>
+
+          <div class="pt-4 flex items-center gap-4">
+            <a href="https://instagram.com/nathaliafrancoadv" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 hover:text-brand-navy transition-colors bg-slate-100 hover:bg-slate-200 px-4 py-2.5 rounded-lg">
+              <i data-lucide="instagram" class="w-4 h-4 text-pink-600"></i>
+              <span>@nathaliafrancoadv</span>
+            </a>
+            <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20falar%20diretamente%20com%20voc%C3%AA." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 text-xs font-semibold text-brand-gold hover:text-brand-goldHover transition-colors">
+              <span>Solicitar atendimento individual</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         LOCALIZAÇÃO & ATENDIMENTO HÍBRIDO
+         Objetivo: Localização física clara + facilidade de rota
+    ===================================================== -->
+    <section class="py-20 px-4 sm:px-8 bg-brand-bgLight">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-10 rounded-3xl border border-slate-200/90 shadow-lg">
+          
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-brand-gold">Onde Estamos</span>
+              <h3 class="font-serif text-2xl sm:text-3xl text-brand-navy font-semibold mt-1">Escritório Presencial em Carpina - PE</h3>
+            </div>
+
+            <div class="space-y-4 text-sm text-slate-600">
+              <div class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="font-semibold text-brand-navy">Endereço:</p>
+                  <p>R. Mal. Deodoro da Fonseca, 293 - São Sebastião, Carpina - PE, 55818-550</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i data-lucide="clock" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="font-semibold text-brand-navy">Horário de Funcionamento:</p>
+                  <p>Segunda a Sexta: 08:00 às 18:00</p>
+                  <p>Sábado: 08:00 às 12:00</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i data-lucide="phone" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="font-semibold text-brand-navy">Telefone / WhatsApp:</p>
+                  <p>(81) 99836-5899</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="https://maps.google.com/?cid=18393859541473067170" 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="inline-flex items-center gap-2 bg-brand-navy hover:bg-brand-card text-white text-xs font-semibold px-4 py-3 rounded-xl transition-all">
+                <i data-lucide="navigation" class="w-4 h-4 text-brand-gold"></i>
+                <span>Ver Rota no Google Maps</span>
+              </a>
+              <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20presencial%20no%20escrit%C3%B3rio." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="inline-flex items-center gap-2 border border-slate-300 hover:bg-slate-50 text-brand-navy text-xs font-semibold px-4 py-3 rounded-xl transition-all">
+                <i data-lucide="calendar" class="w-4 h-4"></i>
+                <span>Agendar Horário Presencial</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 h-[350px] sm:h-[400px] rounded-2xl overflow-hidden border border-slate-200 relative shadow-inner">
+            <!-- Google Maps Embed -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.344445353597!2d-35.2536854!3d-7.8590164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7a9ec8ff5659a1bb%3A0xff441d7351ee80a2!2sR.%20Mal.%20Deodoro%20da%20Fonseca%2C%20293%20-%20S%C3%A3o%20Sebasti%C3%A3o%2C%20Carpina%20-%20PE%2C%2055818-550!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade" 
+              title="Mapa de localização do escritório Dra. Nathália Franco Advocacia">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         FAQ / DÚVIDAS FREQUENTES
+         Objetivo: Eliminar objeções e esclarecer processos
+    ===================================================== -->
+    <section id="faq" class="py-20 sm:py-28 px-4 sm:px-8 bg-white border-t border-slate-200">
+      <div class="max-w-4xl mx-auto">
+        
+        <div class="text-center mb-16">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-gold bg-brand-gold/10 px-3 py-1 rounded-full">Tire Suas Dúvidas</span>
+          <h2 class="font-serif text-3xl sm:text-4xl text-brand-navy font-semibold mt-3">Perguntas Frequentes</h2>
+          <p class="text-brand-textSecondary text-sm sm:text-base mt-2">Respostas diretas sobre como funciona o atendimento e a análise das causas.</p>
+        </div>
+
+        <div class="space-y-4" id="faq-accordion">
+          
+          <!-- Item 1 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden transition-colors">
+            <button class="faq-btn w-full p-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-navy hover:text-brand-gold focus:outline-none transition-colors" aria-expanded="false">
+              <span class="text-base sm:text-lg font-serif">Quem tem direito a receber o benefício BPC/LOAS?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-brand-gold transition-transform duration-300"></i>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              O BPC é destinado a idosos a partir de 65 anos ou pessoas com deficiência de qualquer idade (com impedimentos de longo prazo) que comprovem condição de baixa renda familiar. Não é obrigatório ter contribuído para a Previdência Social para ter acesso a este benefício.
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden transition-colors">
+            <button class="faq-btn w-full p-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-navy hover:text-brand-gold focus:outline-none transition-colors" aria-expanded="false">
+              <span class="text-base sm:text-lg font-serif">O que fazer se meu benefício foi negado pelo INSS?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-brand-gold transition-transform duration-300"></i>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              Muitas negativas do INSS ocorrem por falhas de documentação ou avaliações periciais equivocadas. É possível entrar com recurso administrativo ou com uma ação judicial com laudos complementares para reverter o indeferimento e requerer os valores devidos desde a data do primeiro pedido.
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden transition-colors">
+            <button class="faq-btn w-full p-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-navy hover:text-brand-gold focus:outline-none transition-colors" aria-expanded="false">
+              <span class="text-base sm:text-lg font-serif">Como funciona o atendimento se eu não morar em Carpina?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-brand-gold transition-transform duration-300"></i>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              Nosso escritório conta com estrutura para atendimento 100% online em Recife, região metropolitana ou qualquer estado do Brasil. O envio de documentos é feito de forma segura e prática via WhatsApp ou e-mail, com contratos assinados digitalmente pelo próprio celular.
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden transition-colors">
+            <button class="faq-btn w-full p-5 text-left flex items-center justify-between gap-4 font-semibold text-brand-navy hover:text-brand-gold focus:outline-none transition-colors" aria-expanded="false">
+              <span class="text-base sm:text-lg font-serif">Quais documentos preciso ter em mãos para uma consulta inicial?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-brand-gold transition-transform duration-300"></i>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              Para uma análise rápida: Documento com foto (RG ou CNH), CPF, comprovante de residência e os documentos específicos do caso (como carteira de trabalho, laudos médicos, extrato CNIS ou contratos imobiliários).
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CTA FINAL
+         Objetivo: Chamada irresistível e sem atrito para conversão
+    ===================================================== -->
+    <section class="py-20 px-4 sm:px-8 bg-brand-navy text-white relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(197,168,128,0.18),transparent_70%)] pointer-events-none"></div>
+
+      <div class="max-w-4xl mx-auto text-center relative z-10 space-y-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold">Orientação Especializada</span>
+        
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium leading-tight">
+          Não deixe seus direitos para depois. Agende uma avaliação do seu caso hoje.
+        </h2>
+
+        <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto font-light">
+          A Dra. Nathália Franco está pronta para analisar detalhadamente a sua situação e orientar o melhor caminho jurídico.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+          <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20conversar%20sobre%20o%20meu%20caso%20agora." 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-base px-8 py-4 rounded-xl shadow-2xl shadow-brand-gold/30 transition-all hover:scale-[1.02]">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            <span>Iniciar Atendimento via WhatsApp</span>
+          </a>
+          <a href="tel:5581998365899" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/20 hover:bg-white/5 text-white font-medium text-sm px-6 py-4 rounded-xl transition-all">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>Ligar para (81) 99836-5899</span>
+          </a>
+        </div>
+
+        <p class="text-xs text-slate-400">Atendimento sigiloso, humanizado e de acordo com o Código de Ética da OAB.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       Objetivo: Informações institucionais e conformidade OAB
+  ===================================================== -->
+  <footer class="bg-brand-navy border-t border-white/10 text-slate-400 py-12 px-4 sm:px-8 text-xs">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+      
+      <div class="md:col-span-2 space-y-3">
+        <h3 class="font-serif text-lg font-semibold text-white tracking-wide">Nathália Franco Advocacia</h3>
+        <p class="text-slate-400 leading-relaxed max-w-sm">
+          Assessoria jurídica especializada com foco em Direito Previdenciário (INSS, BPC/LOAS), Direito Trabalhista e Regularizações Patrimoniais.
+        </p>
+        <p class="text-brand-gold text-[11px]">Carpina - PE • Recife - PE • Atendimento em todo o Brasil</p>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="font-semibold text-white uppercase tracking-wider text-[11px]">Navegação Rápida</h4>
+        <ul class="space-y-1.5">
+          <li><a href="#atuacao" class="hover:text-brand-gold transition-colors">Áreas de Atuação</a></li>
+          <li><a href="#diferenciais" class="hover:text-brand-gold transition-colors">Diferenciais</a></li>
+          <li><a href="#sobre" class="hover:text-brand-gold transition-colors">Sobre a Advogada</a></li>
+          <li><a href="#avaliacoes" class="hover:text-brand-gold transition-colors">Avaliações do Google</a></li>
+          <li><a href="#faq" class="hover:text-brand-gold transition-colors">Dúvidas Frequentes</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="font-semibold text-white uppercase tracking-wider text-[11px]">Contato & Local</h4>
+        <p>R. Mal. Deodoro da Fonseca, 293</p>
+        <p>São Sebastião, Carpina - PE</p>
+        <p>Telefone: (81) 99836-5899</p>
+        <div class="pt-2">
+          <a href="https://instagram.com/nathaliafrancoadv" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-brand-gold">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+            <span>@nathaliafrancoadv</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
+      <p>© 2026 Nathália Franco Advocacia. Todos os direitos reservados.</p>
+      <p class="text-slate-400">Atividade jurídica pautada estritamente pelo Código de Ética e Disciplina da OAB.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       WHATSAPP FLOATING BUTTON
+       Objetivo: Contato constante e não intrusivo
+  ===================================================== -->
+  <a href="https://wa.me/5581998365899?text=Ol%C3%A1%2C%20Dra.%20Nath%C3%A1lia.%20Gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20sobre%20meu%20caso." 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Falar no WhatsApp" 
+     id="whatsapp-fab" 
+     class="fixed bottom-6 right-6 z-40 bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-all hover:scale-110 group focus:outline-none">
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+    <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out text-xs font-semibold pl-0 group-hover:pl-2">
+      Falar com a Advogada
+    </span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
